@@ -1,1 +1,2 @@
-First day sprint.
+- Assigned Roles 
+- Created Various User Stories 
