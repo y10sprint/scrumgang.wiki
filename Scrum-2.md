@@ -1,1 +1,5 @@
-TBD
+- Added 3 user stories
+- We chose the best 4 user stories.
+- Added all the user stories to Product Backlog.
+- Added the 4 best user stories to the Sprint Backlog.
+- Developed the code of the game- Changed colour of background, changed speed of the ball, added audio.
