@@ -10,7 +10,9 @@ As a detail-oriented girl, I need a clear and appealing design colour like blue 
 
 As a teenager I need fast movements so that I don't get bored.
 
-As an athlete I need a fast object which I can protect to improve my reaction time
+As an athlete I need a fast object which I can protect to improve my reaction time.
+
+As a 16 year old I need a game that is challenging, but possible to win, so the game is more fun.
 
 
 
