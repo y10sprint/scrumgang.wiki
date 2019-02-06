@@ -1,1 +1,3 @@
-TBD
+- Finished Game 
+- Finished Website
+- Prepared for presentation Friday
