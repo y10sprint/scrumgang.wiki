@@ -10,3 +10,7 @@ As a teenager with ADHD, I need fast movements to keep me calm.
 
 As a 16-year-old, I need a game that is challenging, but possible to win so the game is more fun.
 
+Burndown Chart: 
+
+![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/Burndown%20Chart.png)
+
