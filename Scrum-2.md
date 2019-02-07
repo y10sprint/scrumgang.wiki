@@ -1,4 +1,4 @@
-- Added 3 user stories
-- Updated Burndown Chart
-- Began first draft of presentation
-- Developed the code of the game- Changed colour of background, changed speed of the ball, added audio.
+- Delegated Tasks
+- Updated Burndown Chart and Github
+- Began the first draft of the presentation
+- Developed the code of the game- Added collision and changed the speed of the ball
