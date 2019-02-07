@@ -1,4 +1,5 @@
 - Completed 2 User Stories
-- Stand Up meeting 
+- Burndown and Github
 - Daily goals that will continue throughout the weekend until next scrum 
 - Delegated further responsibilities to each team member  
+- Stand Up meeting 
