@@ -1,3 +1,4 @@
-- Finished Game 
+- Updated burndown chart and git hub 
 - Finished Website
+- Finish the last user story
 - Prepared for presentation Friday
