@@ -17,3 +17,4 @@ Burndown Chart:
 Break Down of Burndown Chart by day: 
 ![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/Screen%20Shot%202019-02-07%20at%2011.33.10%20PM.png)
 ![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/Screen%20Shot%202019-02-07%20at%2011.34.04%20PM.png)
+![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/Screen%20Shot%202019-02-07%20at%2011.34.56%20PM.png)
