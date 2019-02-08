@@ -15,6 +15,6 @@ Scrum Master: Update GitHub, including Sprint Backlog and Burndown Chart, as wel
 
 Product Owner: Continue to formulate/revise user stories realistically 
 
-**Photo of Stand up: **
+**Photo of Stand up:**
 
 ![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/IMG_1340.jpg)
