@@ -15,4 +15,5 @@ Scrum Master: Mainly focused on the organization of the group, including Github 
 Product Owner: Make sure the game is potentially shippable and continue with the presentation
 
 Photo Of Stand up: 
+
 ![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/IMG_1386.jpg)
