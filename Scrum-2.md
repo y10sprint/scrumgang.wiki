@@ -17,3 +17,6 @@ Product Owner: Begin presentation and make sure user stories are fulfilled
 **Photo of Stand up: **
 
 ![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/Screen%20Shot%202019-02-06%20at%202.18.30%20PM.png)
+
+**Blocking Issue?**
+- Team Attendance effected delayed process
