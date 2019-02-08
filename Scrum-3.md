@@ -1,4 +1,4 @@
-**Completed Objectives **
+**Completed Objectives**
 - Updated burndown chart and Github 
 - Finished Website
 - Finish the last user story
