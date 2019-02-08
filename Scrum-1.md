@@ -8,6 +8,9 @@
 **Who does What?**
 
 Coder: Begin acting on game ideas
+
 Designer: Brainstorm design ideas/help code  
+
 Scrum Master: Update GitHub, including Sprint Backlog and Burndown Chart, as well as look over the group
+
 Product Owner: Continue to formulate/revise user stories realistically 
