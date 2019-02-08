@@ -17,3 +17,6 @@ Product Owner: Make sure the game is potentially shippable and continue with the
 **Photo Of Stand up:**
 
 ![](https://raw.githubusercontent.com/y10sprint/scrumgang/master/IMG_1386.jpg)
+
+**Blocking Issues?**
+- Initial User Stories weren't realistic 
